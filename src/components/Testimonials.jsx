@@ -70,19 +70,19 @@ export default function Testimonials() {
   const inView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section className="py-28 bg-cream overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section className="py-16 sm:py-28 bg-cream overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
-        <div className="text-center mb-14">
+        <div className="text-center mb-10 sm:mb-14">
           <div className="flex items-center justify-center gap-3 mb-5">
             <div className="h-px w-10 bg-gold" />
             <span className="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Reviews</span>
             <div className="h-px w-10 bg-gold" />
           </div>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-forest mb-4">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-forest mb-4">
             What Our Customers Say
           </h2>
-          <p className="text-gray-500 text-lg max-w-lg mx-auto">
+          <p className="text-gray-500 text-base sm:text-lg max-w-lg mx-auto">
             Over 100 five-star reviews from homeowners across Greater Manchester.
           </p>
         </div>
@@ -96,10 +96,10 @@ export default function Testimonials() {
           className="relative"
         >
           {/* Fade edges */}
-          <div className="absolute left-0 top-0 bottom-0 w-24 z-10 pointer-events-none"
+          <div className="absolute left-0 top-0 bottom-0 w-8 sm:w-24 z-10 pointer-events-none"
             style={{ background: 'linear-gradient(to right, #FAFAFA, transparent)' }}
           />
-          <div className="absolute right-0 top-0 bottom-0 w-24 z-10 pointer-events-none"
+          <div className="absolute right-0 top-0 bottom-0 w-8 sm:w-24 z-10 pointer-events-none"
             style={{ background: 'linear-gradient(to left, #FAFAFA, transparent)' }}
           />
 
@@ -130,7 +130,7 @@ export default function Testimonials() {
         </motion.div>
 
         {/* Summary stats */}
-        <div className="flex flex-wrap justify-center gap-12 mt-14 pt-14 border-t border-gray-200">
+        <div className="flex flex-wrap justify-center gap-8 sm:gap-12 mt-10 sm:mt-14 pt-10 sm:pt-14 border-t border-gray-200">
           {[
             { value: '4.9', label: 'Average Rating', suffix: '/5' },
             { value: '100+', label: 'Verified Reviews', suffix: '' },

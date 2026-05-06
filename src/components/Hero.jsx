@@ -26,13 +26,13 @@ export default function Hero() {
       <div className="absolute top-0 left-0 w-32 h-32 border-t-2 border-l-2 border-gold/30 pointer-events-none" style={{ zIndex: 3 }} />
       <div className="absolute bottom-0 right-0 w-32 h-32 border-b-2 border-r-2 border-gold/30 pointer-events-none" style={{ zIndex: 3 }} />
 
-      <div className="relative max-w-7xl mx-auto px-6 lg:px-10 py-32 text-center" style={{ zIndex: 4 }}>
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-24 pb-16 sm:py-32 text-center" style={{ zIndex: 4 }}>
         {/* Eyebrow */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex items-center justify-center gap-3 mb-8"
+          className="flex items-center justify-center gap-3 mb-6 sm:mb-8"
         >
           <div className="h-px w-12 bg-gold/60" />
           <span className="text-gold/90 text-xs font-semibold tracking-[0.25em] uppercase">
@@ -46,7 +46,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.35 }}
-          className="font-display text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-[1.08] mb-8"
+          className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-[1.08] mb-6 sm:mb-8"
         >
           Transforming Gardens.{' '}
           <br className="hidden sm:block" />
@@ -60,7 +60,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.55 }}
-          className="text-white/75 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-12"
+          className="text-white/75 text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-8 sm:mb-12"
         >
           Manchester's trusted landscaping specialists — bringing your outdoor
           space to life with craftsmanship you can trust.
@@ -71,18 +71,18 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.7 }}
-          className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center w-full sm:w-auto"
         >
           <button
             onClick={() => scrollTo('contact')}
-            className="group bg-gold hover:bg-gold-light text-forest-dark font-bold px-8 py-4 rounded-full text-base transition-all duration-300 hover:shadow-2xl hover:shadow-gold/40 hover:scale-105 flex items-center gap-2"
+            className="group bg-gold hover:bg-gold-light text-forest-dark font-bold px-8 py-4 rounded-full text-base transition-all duration-300 hover:shadow-2xl hover:shadow-gold/40 hover:scale-105 flex items-center justify-center gap-2 w-full sm:w-auto"
           >
             Get a Free Quote
             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
           </button>
           <button
             onClick={() => scrollTo('services')}
-            className="border-2 border-white/40 hover:border-gold text-white hover:text-gold font-semibold px-8 py-4 rounded-full text-base transition-all duration-300 hover:scale-105"
+            className="border-2 border-white/40 hover:border-gold text-white hover:text-gold font-semibold px-8 py-4 rounded-full text-base transition-all duration-300 hover:scale-105 w-full sm:w-auto"
           >
             Our Services
           </button>
@@ -93,7 +93,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 1.0 }}
-          className="flex flex-wrap justify-center gap-8 mt-20 text-white/50 text-xs tracking-widest uppercase"
+          className="flex flex-wrap justify-center gap-4 sm:gap-8 mt-12 sm:mt-20 text-white/50 text-xs tracking-widest uppercase"
         >
           {['Fully Insured', 'Free Estimates', '100+ Projects', '5★ Rated'].map((badge) => (
             <span key={badge} className="flex items-center gap-2">

@@ -144,17 +144,17 @@ export default function BeforeAfter() {
   const inView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section className="py-28 bg-forest overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section className="py-16 sm:py-28 bg-forest overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
 
         {/* Header */}
-        <div className="text-center mb-14">
+        <div className="text-center mb-10 sm:mb-14">
           <div className="flex items-center justify-center gap-3 mb-5">
             <div className="h-px w-10 bg-gold/60" />
             <span className="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Our Work</span>
             <div className="h-px w-10 bg-gold/60" />
           </div>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">
             See the Difference
           </h2>
           <p className="text-white/60 text-lg max-w-lg mx-auto">
@@ -173,7 +173,7 @@ export default function BeforeAfter() {
         </motion.div>
 
         {/* Thumbnail row */}
-        <div className="flex justify-center gap-4 mt-8 flex-wrap">
+        <div className="flex justify-center gap-3 sm:gap-4 mt-6 sm:mt-8 flex-wrap">
           {pairs.map((pair, i) => (
             <button
               key={i}

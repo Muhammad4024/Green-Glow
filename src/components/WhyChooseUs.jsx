@@ -40,19 +40,19 @@ export default function WhyChooseUs() {
   const inView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section className="py-28 bg-beige">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section className="py-16 sm:py-28 bg-beige">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="flex items-center justify-center gap-3 mb-5">
             <div className="h-px w-10 bg-gold" />
             <span className="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Why Us</span>
             <div className="h-px w-10 bg-gold" />
           </div>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-forest mb-4">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-forest mb-4">
             Why Choose Manchester Green Glow?
           </h2>
-          <p className="text-gray-500 text-lg max-w-xl mx-auto">
+          <p className="text-gray-500 text-base sm:text-lg max-w-xl mx-auto">
             We bring expertise, professionalism, and genuine passion to every single project.
           </p>
         </div>
@@ -69,7 +69,7 @@ export default function WhyChooseUs() {
             <motion.div
               key={title}
               variants={cardVariants}
-              className="bg-white rounded-2xl p-8 text-center hover:shadow-xl hover:shadow-forest/10 transition-all duration-300 hover:-translate-y-2 border border-transparent hover:border-gold/20"
+              className="bg-white rounded-2xl p-6 sm:p-8 text-center hover:shadow-xl hover:shadow-forest/10 transition-all duration-300 hover:-translate-y-2 border border-transparent hover:border-gold/20"
             >
               <div className="w-16 h-16 rounded-2xl bg-forest flex items-center justify-center mx-auto mb-6">
                 <Icon size={28} className="text-gold" />
@@ -85,17 +85,17 @@ export default function WhyChooseUs() {
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.6, duration: 0.6 }}
-          className="mt-16 bg-forest rounded-3xl p-10 text-center text-white"
+          className="mt-10 sm:mt-16 bg-forest rounded-3xl p-6 sm:p-10 text-center text-white"
         >
-          <h3 className="font-display text-3xl font-bold mb-3">
+          <h3 className="font-display text-2xl sm:text-3xl font-bold mb-3">
             Ready to transform your outdoor space?
           </h3>
-          <p className="text-white/70 mb-8 max-w-lg mx-auto">
+          <p className="text-white/70 mb-6 sm:mb-8 max-w-lg mx-auto text-sm sm:text-base">
             Join over 100 happy Manchester homeowners who've trusted us with their gardens.
           </p>
           <button
             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="bg-gold hover:bg-gold-light text-forest-dark font-bold px-10 py-4 rounded-full transition-all duration-300 hover:shadow-xl hover:shadow-gold/30 hover:scale-105"
+            className="bg-gold hover:bg-gold-light text-forest-dark font-bold px-8 sm:px-10 py-4 rounded-full transition-all duration-300 hover:shadow-xl hover:shadow-gold/30 hover:scale-105 w-full sm:w-auto"
           >
             Book Your Free Quote
           </button>

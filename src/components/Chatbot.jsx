@@ -210,8 +210,8 @@ export default function Chatbot() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 40, scale: 0.95 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
-            className="fixed bottom-24 right-6 z-50 w-80 sm:w-96 flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-white/10"
-            style={{ height: '520px' }}
+            className="fixed bottom-24 left-4 right-4 sm:left-auto sm:right-6 sm:w-96 z-50 flex flex-col rounded-2xl shadow-2xl overflow-hidden border border-white/10"
+            style={{ maxHeight: '70vh', height: '520px' }}
           >
             {/* Header */}
             <div className="bg-forest px-5 py-4 flex items-center justify-between flex-shrink-0">

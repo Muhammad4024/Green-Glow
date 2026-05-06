@@ -36,19 +36,19 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-28 bg-cream">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section id="contact" className="py-16 sm:py-28 bg-cream">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="flex items-center justify-center gap-3 mb-5">
             <div className="h-px w-10 bg-gold" />
             <span className="text-gold text-xs font-semibold tracking-[0.2em] uppercase">Get in Touch</span>
             <div className="h-px w-10 bg-gold" />
           </div>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-forest mb-4">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-forest mb-4">
             Request a Free Quote
           </h2>
-          <p className="text-gray-500 text-lg max-w-xl mx-auto">
+          <p className="text-gray-500 text-base sm:text-lg max-w-xl mx-auto">
             Fill in the form below and we'll get back to you within 24 hours. Prefer to talk? Give us a call.
           </p>
         </div>
@@ -58,10 +58,10 @@ export default function Contact() {
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7 }}
-          className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start"
+          className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-10 items-start"
         >
           {/* Form */}
-          <div className="bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-gray-100">
+          <div className="bg-white rounded-3xl p-5 sm:p-8 md:p-10 shadow-sm border border-gray-100">
             {/* Call CTA */}
             <a
               href="tel:01613001234"
@@ -203,7 +203,7 @@ export default function Contact() {
             </div>
 
             {/* Contact details */}
-            <div className="bg-forest rounded-3xl p-8 text-white">
+            <div className="bg-forest rounded-3xl p-5 sm:p-8 text-white">
               <h3 className="font-display text-xl font-bold mb-6">Contact Information</h3>
               <div className="space-y-5">
                 <div className="flex items-start gap-4">
@@ -223,7 +223,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-white/60 text-xs uppercase tracking-wider mb-0.5">Email</p>
-                    <a href="mailto:hello@manchestergreenglow.co.uk" className="text-white font-semibold hover:text-gold transition-colors">
+                    <a href="mailto:hello@manchestergreenglow.co.uk" className="text-white font-semibold hover:text-gold transition-colors break-all text-sm sm:text-base">
                       hello@manchestergreenglow.co.uk
                     </a>
                   </div>

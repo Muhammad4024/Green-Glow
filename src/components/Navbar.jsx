@@ -31,13 +31,14 @@ export default function Navbar() {
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-18 py-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between h-18 py-4">
         {/* Logo */}
         <button
           onClick={() => scrollTo('home')}
-          className="font-display text-xl font-bold text-gold tracking-wide hover:text-gold-light transition-colors"
+          className="font-display font-bold text-gold tracking-wide hover:text-gold-light transition-colors text-left"
         >
-          Manchester Green Glow
+          <span className="hidden sm:inline text-xl">Manchester Green Glow</span>
+          <span className="sm:hidden text-lg">Green Glow</span>
         </button>
 
         {/* Desktop nav */}

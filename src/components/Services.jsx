@@ -69,19 +69,19 @@ export default function Services() {
   const inView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section id="services" className="py-28 bg-cream">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section id="services" className="py-16 sm:py-28 bg-cream">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <div className="flex items-center justify-center gap-3 mb-5">
             <div className="h-px w-10 bg-gold" />
             <span className="text-gold text-xs font-semibold tracking-[0.2em] uppercase">What We Do</span>
             <div className="h-px w-10 bg-gold" />
           </div>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-forest mb-4">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-forest mb-4">
             Our Services
           </h2>
-          <p className="text-gray-500 text-lg max-w-xl mx-auto">
+          <p className="text-gray-500 text-base sm:text-lg max-w-xl mx-auto">
             From initial design concepts to ongoing maintenance — we handle every aspect of your outdoor space.
           </p>
         </div>
@@ -92,13 +92,13 @@ export default function Services() {
           variants={containerVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"
+          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5"
         >
           {services.map(({ icon: Icon, title, desc }) => (
             <motion.div
               key={title}
               variants={cardVariants}
-              className="service-card bg-white rounded-2xl p-6 cursor-default"
+              className="service-card bg-white rounded-2xl p-5 sm:p-6 cursor-default"
             >
               <div className="w-12 h-12 rounded-xl bg-forest/8 flex items-center justify-center mb-5" style={{ backgroundColor: 'rgba(27,67,50,0.08)' }}>
                 <Icon size={22} className="text-forest" />
@@ -112,10 +112,10 @@ export default function Services() {
         </motion.div>
 
         {/* CTA */}
-        <div className="text-center mt-14">
+        <div className="text-center mt-10 sm:mt-14">
           <button
             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="bg-forest hover:bg-forest-light text-white font-semibold px-10 py-4 rounded-full text-base transition-all duration-300 hover:shadow-xl hover:shadow-forest/30 hover:scale-105"
+            className="bg-forest hover:bg-forest-light text-white font-semibold px-8 sm:px-10 py-4 rounded-full text-base transition-all duration-300 hover:shadow-xl hover:shadow-forest/30 hover:scale-105 w-full sm:w-auto"
           >
             Get a Free Quote for Any Service
           </button>

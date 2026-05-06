@@ -50,10 +50,10 @@ export default function Footer() {
   return (
     <footer className="bg-forest-dark text-white">
       {/* Main footer */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12">
           {/* Brand */}
-          <div className="lg:col-span-1">
+          <div className="sm:col-span-2 lg:col-span-1">
             <h3 className="font-display text-2xl font-bold text-gold mb-3">
               Manchester Green Glow
             </h3>
@@ -78,10 +78,10 @@ export default function Footer() {
               </a>
               <a
                 href="mailto:hello@manchestergreenglow.co.uk"
-                className="flex items-center gap-3 text-white/70 hover:text-gold transition-colors text-sm"
+                className="flex items-start gap-3 text-white/70 hover:text-gold transition-colors text-sm"
               >
-                <Mail size={15} className="text-gold" />
-                hello@manchestergreenglow.co.uk
+                <Mail size={15} className="text-gold flex-shrink-0 mt-0.5" />
+                <span className="break-all">hello@manchestergreenglow.co.uk</span>
               </a>
               <div className="flex items-center gap-3 text-white/70 text-sm">
                 <MapPin size={15} className="text-gold" />
@@ -171,7 +171,7 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-white/40 text-xs">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-white/40 text-xs text-center sm:text-left">
           <p>© 2025 Manchester Green Glow. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-gold transition-colors">Privacy Policy</a>

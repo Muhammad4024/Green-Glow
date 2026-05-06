@@ -52,14 +52,14 @@ export default function About() {
   const inView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="about" className="py-28 bg-beige overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section id="about" className="py-16 sm:py-28 bg-beige overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         <motion.div
           ref={ref}
           variants={containerVariants}
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
-          className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center"
+          className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-24 items-center"
         >
           {/* Text column */}
           <div>
@@ -70,7 +70,7 @@ export default function About() {
 
             <motion.h2
               variants={itemVariants}
-              className="font-display text-4xl md:text-5xl font-bold text-forest leading-tight mb-6"
+              className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-forest leading-tight mb-6"
             >
               Rooted in Manchester,{' '}
               <em className="not-italic text-gold">growing</em>{' '}
@@ -79,7 +79,7 @@ export default function About() {
 
             <motion.p
               variants={itemVariants}
-              className="text-gray-600 text-lg leading-relaxed mb-6"
+              className="text-gray-600 text-base sm:text-lg leading-relaxed mb-6"
             >
               Manchester Green Glow is a local landscaping company dedicated to
               transforming outdoor spaces across Greater Manchester. Built on
@@ -89,7 +89,7 @@ export default function About() {
 
             <motion.p
               variants={itemVariants}
-              className="text-gray-600 text-lg leading-relaxed mb-10"
+              className="text-gray-600 text-base sm:text-lg leading-relaxed mb-8 sm:mb-10"
             >
               From small domestic gardens to large commercial projects, our
               experienced team delivers results that our customers love —
@@ -114,9 +114,9 @@ export default function About() {
                 <motion.div
                   key={stat.label}
                   variants={itemVariants}
-                  className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-gray-100"
+                  className="bg-white rounded-2xl p-5 sm:p-8 shadow-sm hover:shadow-md transition-shadow border border-gray-100"
                 >
-                  <div className="font-display text-5xl font-bold text-forest mb-2">
+                  <div className="font-display text-4xl sm:text-5xl font-bold text-forest mb-2">
                     <AnimatedCounter
                       target={stat.value}
                       suffix={stat.suffix}
@@ -132,12 +132,12 @@ export default function About() {
             {/* Area coverage badge */}
             <motion.div
               variants={itemVariants}
-              className="mt-6 bg-forest rounded-2xl p-6 text-white flex items-center gap-4"
+              className="mt-6 bg-forest rounded-2xl p-4 sm:p-6 text-white flex items-start sm:items-center gap-3 sm:gap-4"
             >
               <div className="text-3xl">📍</div>
               <div>
                 <p className="font-semibold text-gold text-sm uppercase tracking-wider mb-1">Service Area</p>
-                <p className="text-white/80 text-sm">
+                <p className="text-white/80 text-sm leading-relaxed">
                   Manchester · Salford · Stockport · Trafford · Bury · Bolton & surrounding areas
                 </p>
               </div>

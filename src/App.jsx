@@ -25,17 +25,6 @@ export default function App() {
       <Footer />
       <Chatbot />
 
-      {/* Mobile floating CTA */}
-      <a
-        href="#contact"
-        onClick={(e) => {
-          e.preventDefault();
-          document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-        }}
-        className="fixed bottom-24 left-6 z-40 md:hidden bg-gold hover:bg-gold-light text-forest-dark font-bold text-sm px-5 py-3 rounded-full shadow-xl shadow-gold/40 transition-all duration-300 hover:scale-105"
-      >
-        Get a Quote
-      </a>
     </>
   );
 }
