@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body bg-cream;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+  }
+
+  #root {
+    width: 100%;
+    text-align: left;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .gold-underline-animate {
+    position: relative;
+    display: inline-block;
+  }
+
+  .gold-underline-animate::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(90deg, #C9A84C, #E0C068, #C9A84C);
+    border-radius: 2px;
+    animation: goldUnderline 1.2s ease forwards 0.8s;
+  }
+
+  @keyframes goldUnderline {
+    0% { width: 0%; }
+    100% { width: 100%; }
+  }
+
+  .testimonial-track {
+    display: flex;
+    width: max-content;
+    animation: scrollLeft 40s linear infinite;
+  }
+
+  .testimonial-track:hover {
+    animation-play-state: paused;
+  }
+
+  @keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .glow-divider {
+    box-shadow: 0 0 20px 8px rgba(201, 168, 76, 0.7), 0 0 60px 20px rgba(255, 255, 255, 0.15);
+  }
+
+  .service-card {
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+
+  .service-card:hover {
+    border-color: #C9A84C;
+    box-shadow: 0 0 0 1px rgba(201, 168, 76, 0.3), 0 20px 40px rgba(27, 67, 50, 0.12);
+    transform: translateY(-6px);
+  }
+
+  .grain-bg {
+    position: relative;
+  }
+
+  .grain-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
+    background-size: 200px 200px;
+    pointer-events: none;
+    opacity: 0.4;
+    z-index: 1;
+    mix-blend-mode: overlay;
+  }
+}
